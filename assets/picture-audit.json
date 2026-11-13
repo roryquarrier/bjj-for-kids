@@ -1,0 +1,164 @@
+{
+ "_note": "Every picture was generated with google/gemini-2.5-flash-image (Nano Banana, via OpenRouter) from the prompts in picture-prompts.json, then checked by a vision model for: does it show the intended jiu jitsu position/move, is it technically sensible, is there any text, and is anything misleading for a child. Pictures that failed were regenerated.",
+ "generator": "google/gemini-2.5-flash-image via OpenRouter",
+ "verifier": "google/gemini-2.5-flash (vision)",
+ "image_count": 21,
+ "results": {
+  "hero": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A happy child with dark hair in a ponytail wearing a white gi with a pink belt stands on a blue mat, with hands together in front of them, smiling. A punching bag and two focus mitts are on the wall in the background."
+  },
+  "body": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A happy five-year-old girl with dark skin, black hair in a high ponytail, wearing a white gi with a pink belt, stands straight with arms at her sides and feet apart on a blue mat. Her whole body is visible."
+  },
+  "hands": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "Two happy children, one with a pink belt and the other with a yellow belt, are standing on a blue mat, each gripping the other's gi sleeve with both hands."
+  },
+  "hips": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [
+    "The hips are not lifted high off the mat, as requested. The hips are only slightly off the mat, if at all, which is not 'high'."
+   ],
+   "seen": "A cartoon girl with black hair in a ponytail and a pink belt is lying on her back on a blue mat with her knees bent and feet flat on the mat. Her hips are slightly lifted off the mat."
+  },
+  "tap": {
+   "shows_technique": false,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [
+    "The girl is not tapping. Her hands are open and facing up, but not making contact with the mat in a tapping motion. To show tapping, at least one hand should be clearly touching the mat."
+   ],
+   "seen": "A girl with black hair and a pink belt lies on a blue mat with her arms spread, smiling, while a boy with black hair and a yellow belt kneels beside her, also smiling."
+  },
+  "guard": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A girl with black hair and a pink belt is lying on her back, wrapping her legs around the waist of a boy with a yellow belt who is kneeling over her. Both are smiling and on a blue mat."
+  },
+  "mount": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A girl in a white gi with a pink belt is kneeling on the stomach of a boy in a white gi with a yellow belt, who is lying on his back on a blue mat. Both children are smiling and looking at each other, with the girl's hands resting on the boy's chest."
+  },
+  "side": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A happy girl with black hair and a pink belt is in a side control position on top of a boy with a yellow belt, both smiling on a blue mat."
+  },
+  "back": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A happy-looking girl with black hair and a pink belt is sitting on a mat behind a boy with a yellow belt, with her legs wrapped around his waist and her arms around his chest. Both are wearing white gis."
+  },
+  "shrimp": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A happy cartoon girl in a white gi with a pink belt and black ponytail lies on a blue mat on her back, with one foot planted on the mat, and her hips slightly shifted to the side, supported by her elbows."
+  },
+  "bridge": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A happy young girl in a gi and pink belt is performing a bridge on a blue mat, with her head and hands flat on the mat, and her hips pushed upwards."
+  },
+  "roll": {
+   "shows_technique": true,
+   "technically_sound": false,
+   "has_text": false,
+   "misleading": [
+    "The head is placed directly on the mat, which is a common mistake for forward rolls and could lead to neck injury. For a safe forward roll, the back of the neck/upper back should be used to roll over, not the crown of the head or forehead.",
+    "The arms are not extended forward or to the sides to brace or guide the roll, which is crucial for safety and control."
+   ],
+   "seen": "A happy child in a white gi with a pink belt is depicted mid-forward roll on a blue mat, with her head on the mat and her body curled."
+  },
+  "seq1": {
+   "shows_technique": null,
+   "technically_sound": null,
+   "has_text": null,
+   "misleading": [
+    "'choices'"
+   ],
+   "seen": ""
+  },
+  "seq2": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A boy with a yellow belt stands over a girl with a pink belt who is lying on her back, with his hands holding her gi pants near her knees, which are bent slightly. Both children are smiling."
+  },
+  "seq3": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A girl in a white gi with a pink belt is lying on her back on a blue mat, happily smiling, while a boy in a white gi with a yellow belt, also smiling, stands over her, holding both her legs together and to one side. He appears to be stepping around her legs."
+  },
+  "seq4": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A girl in a white gi with a pink belt is lying chest-to-chest on top of a boy in a white gi with a yellow belt, who is on his stomach on a blue mat. Both children are smiling."
+  },
+  "warmup": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "Three young children in white gis with belts (two white, one pink) are standing in a row on a blue mat, with their arms raised above their heads and hands open."
+  },
+  "game": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "Two happy children, one girl with a pink belt and one boy with a yellow belt, are on all fours in a crab crawl position on a blue mat, facing forward with their heads turned slightly towards each other, smiling broadly."
+  },
+  "highfive": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "Two children wearing gi stand on a blue mat, facing each other and performing a high five with big smiles on their faces. The child on the left has black hair in a ponytail and a pink belt, while the child on the right has black hair and a yellow belt."
+  },
+  "bow": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A cartoon girl with black hair in a ponytail, wearing a white gi with a pink belt, stands on a blue mat and bows forward, smiling with her hands at her sides."
+  },
+  "coach": {
+   "shows_technique": true,
+   "technically_sound": true,
+   "has_text": false,
+   "misleading": [],
+   "seen": "A friendly adult coach in a black martial arts uniform is kneeling on a blue mat next to a happy five-year-old girl in a white gi with a pink belt. The adult has an arm around the child's back and is pointing with the other hand, while both are smiling."
+  }
+ }
+}

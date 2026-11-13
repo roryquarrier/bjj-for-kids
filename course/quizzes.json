@@ -1,0 +1,353 @@
+{
+ "_note": "Quiz bank for the BJJ for Kids course. Keys are section ids. 'answer' is a 0-based index into options.",
+ "body-01": {
+  "title": "Your Body",
+  "questions": [
+   {
+    "q": "Which part of your body is your strongest?",
+    "options": [
+     "Your hips",
+     "Your ears",
+     "Your nose"
+    ],
+    "answer": 0,
+    "why": "Your hips are the strongest part! You push and wriggle with your hips."
+   },
+   {
+    "q": "What do your hands do in jiu jitsu?",
+    "options": [
+     "They hold the sleeves",
+     "They hold the mat",
+     "They go in your pockets"
+    ],
+    "answer": 0,
+    "why": "Your hands hold your friend's sleeve or collar."
+   },
+   {
+    "q": "What do your feet do?",
+    "options": [
+     "They push",
+     "They sleep",
+     "They hide"
+    ],
+    "answer": 0,
+    "why": "Your feet push the mat to help you slide away."
+   }
+  ]
+ },
+ "safe-words": {
+  "title": "Safe Words",
+  "questions": [
+   {
+    "q": "What does TAP mean?",
+    "options": [
+     "Stop, please",
+     "Go faster",
+     "Well done"
+    ],
+    "answer": 0,
+    "why": "Tap means stop, please. You tap the mat with your flat hand."
+   },
+   {
+    "q": "If your friend taps, what do you do?",
+    "options": [
+     "Stop straight away",
+     "Keep going",
+     "Count to ten first"
+    ],
+    "answer": 0,
+    "why": "You stop straight away. Tap means stop, for both of you."
+   },
+   {
+    "q": "Where do we practise jiu jitsu?",
+    "options": [
+     "On a soft mat",
+     "On a hard floor",
+     "On the stairs"
+    ],
+    "answer": 0,
+    "why": "Only on a soft mat, with your coach watching."
+   }
+  ]
+ },
+ "guard": {
+  "title": "The Guard",
+  "questions": [
+   {
+    "q": "In the guard, where are you?",
+    "options": [
+     "On the bottom with your legs in front",
+     "On top",
+     "Standing up high"
+    ],
+    "answer": 0,
+    "why": "In the guard you are on the bottom and your legs are a fence."
+   },
+   {
+    "q": "What are your legs like in the guard?",
+    "options": [
+     "A fence",
+     "A pillow",
+     "A hat"
+    ],
+    "answer": 0,
+    "why": "Your legs are a fence that keeps your friend away."
+   },
+   {
+    "q": "In the guard, who is the boss?",
+    "options": [
+     "The person on the bottom",
+     "The person standing",
+     "Nobody"
+    ],
+    "answer": 0,
+    "why": "The person on the bottom is the boss in the guard!"
+   }
+  ]
+ },
+ "mount": {
+  "title": "The Mount",
+  "questions": [
+   {
+    "q": "In the mount, where are you?",
+    "options": [
+     "On top",
+     "Underneath",
+     "Behind"
+    ],
+    "answer": 0,
+    "why": "The mount is when you are on top, sitting on their tummy."
+   },
+   {
+    "q": "Where do your knees go?",
+    "options": [
+     "Wide on the mat",
+     "Up in the air",
+     "Together"
+    ],
+    "answer": 0,
+    "why": "Knees wide on the mat. Then you are steady like a mountain."
+   },
+   {
+    "q": "What do you do with your hands?",
+    "options": [
+     "Put them on the chest",
+     "Put them on your head",
+     "Wave them"
+    ],
+    "answer": 0,
+    "why": "Hands on the chest, gently."
+   }
+  ]
+ },
+ "side": {
+  "title": "Side Control",
+  "questions": [
+   {
+    "q": "In side control, where are you?",
+    "options": [
+     "Next to your friend, chest to chest",
+     "Far away",
+     "On your back"
+    ],
+    "answer": 0,
+    "why": "You lie beside your friend with your chest on their chest."
+   },
+   {
+    "q": "What do you hug?",
+    "options": [
+     "One arm",
+     "Their foot",
+     "Their head"
+    ],
+    "answer": 0,
+    "why": "You hug one arm to hold the position."
+   },
+   {
+    "q": "Is side control a hold or a hurt?",
+    "options": [
+     "A gentle hold",
+     "A hurt",
+     "A game with a ball"
+    ],
+    "answer": 0,
+    "why": "It is a gentle hold. You hold — you never hurt."
+   }
+  ]
+ },
+ "back": {
+  "title": "Taking the Back",
+  "questions": [
+   {
+    "q": "In 'the back', where are you?",
+    "options": [
+     "Behind your friend",
+     "In front of your friend",
+     "Under the mat"
+    ],
+    "answer": 0,
+    "why": "You sit behind your friend, like a backpack!"
+   },
+   {
+    "q": "Do we squeeze the neck?",
+    "options": [
+     "Never",
+     "Always",
+     "Sometimes"
+    ],
+    "answer": 0,
+    "why": "Never. In children's jiu jitsu we hold the chest, never the neck."
+   },
+   {
+    "q": "What do you hug?",
+    "options": [
+     "The chest",
+     "The leg",
+     "The foot"
+    ],
+    "answer": 0,
+    "why": "Gentle arms around the chest."
+   }
+  ]
+ },
+ "shrimp": {
+  "title": "The Shrimp",
+  "questions": [
+   {
+    "q": "What does the shrimp do?",
+    "options": [
+     "Wriggle your hips away",
+     "Make you fly",
+     "Put you to sleep"
+    ],
+    "answer": 0,
+    "why": "The shrimp slides your hips away so you can escape."
+   },
+   {
+    "q": "What do you push with?",
+    "options": [
+     "One foot",
+     "Your head",
+     "Your ears"
+    ],
+    "answer": 0,
+    "why": "You plant one foot and push, and your hips slide away."
+   },
+   {
+    "q": "What animal is the move named after?",
+    "options": [
+     "A shrimp",
+     "A lion",
+     "An elephant"
+    ],
+    "answer": 0,
+    "why": "A shrimp — it curls up and springs backwards!"
+   }
+  ]
+ },
+ "bridge": {
+  "title": "The Bridge",
+  "questions": [
+   {
+    "q": "What does the bridge do?",
+    "options": [
+     "Pushes your hips up",
+     "Pushes your head up",
+     "Rolls you over backwards"
+    ],
+    "answer": 0,
+    "why": "The bridge pushes your hips up high, like a little bridge."
+   },
+   {
+    "q": "Where do your feet go?",
+    "options": [
+     "Flat on the mat",
+     "In the air",
+     "Under your bottom"
+    ],
+    "answer": 0,
+    "why": "Feet flat on the mat, near your bottom. Then push!"
+   },
+   {
+    "q": "Which two moves are best friends?",
+    "options": [
+     "Bridge and shrimp",
+     "Roll and sleep",
+     "Jump and spin"
+    ],
+    "answer": 0,
+    "why": "Bridge (hips up) and shrimp (hips away) work together."
+   }
+  ]
+ },
+ "rolls": {
+  "title": "Safe Rolls",
+  "questions": [
+   {
+    "q": "Where do we roll?",
+    "options": [
+     "On the soft mat",
+     "On the floor",
+     "On a bed"
+    ],
+    "answer": 0,
+    "why": "Only on the mat, with your coach watching."
+   },
+   {
+    "q": "What do you do with your chin?",
+    "options": [
+     "Tuck it in",
+     "Put it up high",
+     "Turn it to one side"
+    ],
+    "answer": 0,
+    "why": "Chin in, tuck it to your chest. That keeps your head safe."
+   },
+   {
+    "q": "When you fall backwards, what do you do?",
+    "options": [
+     "Chin in, sit down, slap the mat",
+     "Put your arms out straight",
+     "Land on your head"
+    ],
+    "answer": 0,
+    "why": "Chin in, sit down, and slap the mat with flat arms."
+   }
+  ]
+ },
+ "open-guard": {
+  "title": "Open the Guard",
+  "questions": [
+   {
+    "q": "What is step 1?",
+    "options": [
+     "Kneel inside the guard, hands on the hips",
+     "Stand up and jump",
+     "Lie down"
+    ],
+    "answer": 0,
+    "why": "First, kneel inside the guard and put your hands on the hips."
+   },
+   {
+    "q": "What is step 2?",
+    "options": [
+     "Stand up",
+     "Sit down",
+     "Roll over"
+    ],
+    "answer": 0,
+    "why": "Stand up — and their legs open, like a door!"
+   },
+   {
+    "q": "What is the last step?",
+    "options": [
+     "Lie chest to chest — side control",
+     "Run away",
+     "Sit in the guard again"
+    ],
+    "answer": 0,
+    "why": "Finally you lie chest to chest. That is side control!"
+   }
+  ]
+ }
+}
